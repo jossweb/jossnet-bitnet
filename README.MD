@@ -23,9 +23,9 @@ This project is still in progress. The model is able to return logical results, 
 
 This project uses the [bitnet-b1.58-2B-4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) model. By default, Microsoft provides the model in `.safetensors` format, so I used Python to convert it into `.bin` files. 
 
-The converted model is available on my [Hugging Face repository](https://huggingface.co/Dr-joss/bitnet-b1.58-2B-metal-weight).
+The converted model is available on my [Hugging Face repository](https://huggingface.co/just-joss/bitnet-b1.58-2B-metal-weight).
 
 ## License & References
 
-* Hugging Face model: [Dr-joss/bitnet-b1.58-2B-metal-weight](https://huggingface.co/Dr-joss/bitnet-b1.58-2B-metal-weight)
+* Hugging Face model: [just-joss/bitnet-b1.58-2B-metal-weight](https://huggingface.co/just-joss/bitnet-b1.58-2B-metal-weight)
 * License: MIT License (Copyright © FIGUEIRAS Jossua)
